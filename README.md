@@ -1,7 +1,7 @@
 # Python Student Marks Management
 
 ## About
-This repository contains my Python programming practice projects.
+A beginner-friendly Python project created as part of my programming learning journey.
 
 ## Features
 - Accept student name.
@@ -15,6 +15,11 @@ This repository contains my Python programming practice projects.
 - Loops
 - Functions
 - Git and GitHub
+
+## Technologies Used
+- Python
+- Git
+- GitHub
 
 ## Author
 Shoaib
