@@ -1,4 +1,4 @@
-=# Python Student Marks Management
+# Python Student Marks Management
 
 ## About
 This repository contains my Python programming practice projects.
